@@ -1,26 +1,58 @@
 # TechFlow Solutions
 
 ## Sobre o projeto
-Um sistema para cadastrar e organizar tarefas.
+O TechFlow Solutions é um sistema web de gerenciamento de tarefas desenvolvido como projeto acadêmico de Engenharia de Software.
 
 ## Objetivo
-Ajudar a equipe a controlar suas tarefas e acompanhar o que já foi feito.
+Facilitar o cadastro, a organização e o acompanhamento de tarefas.
 
 ## Funcionalidades
-- Adicionar tarefas.
-- Ver tarefas cadastradas.
+- Cadastrar tarefas com título e descrição.
+- Listar tarefas cadastradas.
 - Editar tarefas.
 - Excluir tarefas.
-- Marcar tarefas como concluídas.
+- Organizar tarefas em um quadro Kanban.
+- Executar testes automatizados.
 
-## Tecnologias
+## Tecnologias utilizadas
 - Python
-- Flask
 - SQLite
-- HTML e CSS
+- HTML
+- Git e GitHub
+- Pytest
+- GitHub Actions
+
+## Como executar o projeto
+
+1. Instale o Python.
+2. Abra a pasta do projeto no terminal.
+3. Execute o comando:
+
+```bash
+python app.py
+```
+
+4. Acesse no navegador:
+
+```text
+http://localhost:8000
+```
+
+## Testes automatizados
+
+Para executar os testes, utilize:
+
+```bash
+python -m pytest -v
+```
+
+Os testes verificam as operações de cadastro, busca, edição e exclusão de tarefas.
 
 ## Metodologia
-Vamos utilizar o Kanban para organizar as tarefas em: A Fazer, Em Progresso e Concluído.
+O desenvolvimento foi organizado utilizando um quadro Kanban no GitHub Projects, com as etapas de planejamento, desenvolvimento, revisão e conclusão.
+
+## Alteração de escopo
+Durante o desenvolvimento, foi incluída a documentação do projeto e a elaboração de diagramas UML, ampliando o escopo inicial.
 
 ## Autor
-Projeto desenvolvido para a disciplina de Engenharia de Software.
+Thiago-A7X
