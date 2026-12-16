@@ -1,0 +1,25 @@
+
+name: Testes automatizados
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar o projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+
+      - name: Instalar pytest
+        run: pip install pytest
+
+      - name: Executar testes
+        run: python -m pytest -v

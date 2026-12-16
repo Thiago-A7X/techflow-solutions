@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TaskManager</title>
+</head>
+
+<body>
+
+    <h1>TaskManager</h1>
+
+    <h2>Cadastro de tarefas</h2>
+
+    
+    <form method="POST" action="/">
+    <label>Título da tarefa:</label>
+    <input type="text" name="titulo" placeholder="Digite o título" required>
+
+    <br><br>
+
+    <label>Descrição:</label>
+    <input type="text" name="descricao" placeholder="Digite a descrição" required>
+
+    <br><br>
+
+    <button type="submit">Cadastrar tarefa</button>
+    </form>
+
+
+    <h2>Minhas tarefas</h2>
+
+<div id="lista-tarefas">
+    <p>Nenhuma tarefa cadastrada.</p>
+</div>
+
+</body>
+</html>
