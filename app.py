@@ -40,17 +40,22 @@ class MeuServidor(BaseHTTPRequestHandler):
         lista = ""
 
         for tarefa in tarefas:
+            status = "Concluída" if tarefa[3] else "Pendente"
+
             lista += f"""
             <div>
                 <p>{tarefa[1]} - {tarefa[2]}</p>
+                <p>Status: {status}</p>
+
+                <form method="POST" action="/">
+                    <input type="hidden" name="concluir" value="{tarefa[0]}">
+                    <button type="submit">Marcar como concluída</button>
+                </form>
 
                 <form method="POST" action="/">
                     <input type="hidden" name="editar" value="{tarefa[0]}">
-
                     <input type="text" name="titulo" value="{tarefa[1]}" required>
-
                     <input type="text" name="descricao" value="{tarefa[2]}" required>
-
                     <button type="submit">Salvar edição</button>
                 </form>
 
@@ -82,12 +87,16 @@ class MeuServidor(BaseHTTPRequestHandler):
             id = int(dados["excluir"][0])
             gerenciador.excluir(id)
 
+        # Verifica se o usuário quer concluir uma tarefa
+        elif "concluir" in dados:
+            id = int(dados["concluir"][0])
+            gerenciador.concluir(id)
+
         # Verifica se o usuário quer editar uma tarefa
         elif "editar" in dados:
             id = int(dados["editar"][0])
             titulo = dados["titulo"][0]
             descricao = dados["descricao"][0]
-
             gerenciador.editar(id, titulo, descricao)
 
         else:

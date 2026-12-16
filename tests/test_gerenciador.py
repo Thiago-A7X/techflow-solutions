@@ -68,3 +68,13 @@ def test_excluir(gerenciador_teste):
     tarefas = gerenciador_teste.listar()
 
     assert len(tarefas) == 0
+
+# Testa se a tarefa foi concluída
+def test_concluir(gerenciador_teste):
+    gerenciador_teste.cadastrar("Estudar", "Estudar Python")
+
+    gerenciador_teste.concluir(1)
+
+    tarefa = gerenciador_teste.buscar(1)
+
+    assert tarefa[3] == 1
