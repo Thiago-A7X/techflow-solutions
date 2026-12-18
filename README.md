@@ -11,8 +11,8 @@ Facilitar o cadastro, a organização e o acompanhamento de tarefas.
 - Listar tarefas cadastradas.
 - Editar tarefas.
 - Excluir tarefas.
-- Organizar tarefas em um quadro Kanban.
-- Executar testes automatizados.
+- Marcar tarefas como concluídas.
+- Acompanhar o status das tarefas.
 
 ## Tecnologias utilizadas
 - Python
@@ -46,13 +46,15 @@ Para executar os testes, utilize:
 python -m pytest -v
 ```
 
-Os testes verificam as operações de cadastro, busca, edição e exclusão de tarefas.
+Os testes verificam as operações de cadastro, busca, edição, exclusão e conclusão de tarefas.
 
 ## Metodologia
-O desenvolvimento foi organizado utilizando um quadro Kanban no GitHub Projects, com as etapas de planejamento, desenvolvimento, revisão e conclusão.
+O desenvolvimento foi organizado utilizando um quadro Kanban no GitHub Projects, com etapas de planejamento, desenvolvimento, revisão e conclusão.
 
 ## Alteração de escopo
-Durante o desenvolvimento, foi incluída a documentação do projeto e a elaboração de diagramas UML, ampliando o escopo inicial.
+Durante o desenvolvimento, foi identificada a necessidade de permitir que o usuário marcasse suas tarefas como concluídas.
+
+Essa funcionalidade foi adicionada ao sistema, testada automaticamente com Pytest e integrada ao GitHub Actions. A alteração também foi registrada no quadro Kanban do projeto.
 
 ## Autor
 Thiago-A7X
