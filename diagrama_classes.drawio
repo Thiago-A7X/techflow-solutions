@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Página-1">
+    <mxGraphModel dx="905" dy="375" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="qMi_ysM14OxEycIECeb--5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#000000,#000000);strokeWidth=2;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#A9C4EB;" value="" vertex="1">
+          <mxGeometry height="60" width="290" x="206" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;fontStyle=1;fontFamily=century gothic;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3Dcentury%2Bgothic;" value="TechFlow Solutions" vertex="1">
+          <mxGeometry height="30" width="250" x="226" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontStyle=1;fontFamily=century gothic;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3Dcentury%2Bgothic;" value="Diagrama de classes UML" vertex="1">
+          <mxGeometry height="30" width="240" x="231" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--8" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=9;" value="" vertex="1">
+          <mxGeometry height="137.5" width="170" x="144" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--9" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#7EA6E0;strokeColor=light-dark(#000000,#000000);" value="" vertex="1">
+          <mxGeometry height="30" width="170" x="144" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--24" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="qMi_ysM14OxEycIECeb--11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="qMi_ysM14OxEycIECeb--8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontFamily=century gothic;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3Dcentury%2Bgothic;fontStyle=1" value="Tarefa" vertex="1">
+          <mxGeometry height="30" width="60" x="199" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="144" y="222" as="sourcePoint" />
+            <mxPoint x="313.9999999999999" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--18" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="137.5" width="290" x="394" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--19" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#7EA6E0;strokeColor=light-dark(#000000,#000000);" value="" vertex="1">
+          <mxGeometry height="30" width="290" x="394" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--20" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontFamily=century gothic;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3Dcentury%2Bgothic;fontStyle=1" value="Gerenciador Tarefas" vertex="1">
+          <mxGeometry height="30" width="165" x="456.5" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--26" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="- id: int&lt;div&gt;- titulo: str&lt;/div&gt;&lt;div&gt;- descricao: str&lt;/div&gt;&lt;div&gt;- concluida: bool&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="150" x="148" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--27" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=9;fontFamily=Helvetica;fontStyle=0" value="+ concluir(): None&lt;div&gt;+ editar(titulo: str, descricao: str): None&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="170" x="148" y="214.5" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--29" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="+ cadastrar(titulo: str, descricao: srt): None&lt;div&gt;+ listar(): List[Tarefa]&lt;/div&gt;&lt;div&gt;+ buscar(id: int): Tarefa None&lt;/div&gt;&lt;div&gt;+ editar(id: int, titulo: str, descricao: str): None&lt;/div&gt;&lt;div&gt;+ excluir(id: int): None&lt;/div&gt;&lt;div&gt;+ concluir(id: int): None&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="394" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--32" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="314" y="162" as="sourcePoint" />
+            <mxPoint x="394" y="162" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--33" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;" value="&amp;nbsp;0..*&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; 1&amp;nbsp; &amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="80" x="314" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="qMi_ysM14OxEycIECeb--34" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="gerencia" vertex="1">
+          <mxGeometry height="10" width="66" x="318" y="162" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
