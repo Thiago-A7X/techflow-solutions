@@ -59,7 +59,7 @@ class MeuServidor(BaseHTTPRequestHandler):
                     <button type="submit">Salvar edição</button>
                 </form>
 
-                <form method="POST" action="/">
+                <form method="POST" action="/" onsubmit="return confirm('Tem certeza que deseja excluir esta tarefa?');">
                     <button type="submit" name="excluir" value="{tarefa[0]}">
                         Excluir
                     </button>
